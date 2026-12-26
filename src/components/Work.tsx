@@ -62,8 +62,8 @@ const projects: Project[] = [
   {
     title: 'Itemize.cloud',
     description:
-      'A CRM and workspace platform that brings contacts, deals, canvases, and automations together so teams stop juggling spreadsheets and disconnected tools.',
-    outcome: 'Contacts, pipelines, and canvases in one AI-assisted workspace.',
+      'Estimates, invoices and payments for small service businesses, with who still owes you on the first screen.',
+    outcome: 'Shows a small business who owes it money, and what to send next.',
     media: 'itemize',
     tags: ['React', 'TypeScript', 'Gemini API'],
     link: 'https://itemize.cloud',
